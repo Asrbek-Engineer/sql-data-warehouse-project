@@ -187,6 +187,6 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## About Me
 
-**Asrbek**: aspiring Data Engineer from Tashkent, Uzbekistan.
+**Asrbek**: SQL, Python and data cleaning. Tashkent, Uzbekistan.
 
 - GitHub: [Asrbek-Engineer](https://github.com/Asrbek-Engineer)
